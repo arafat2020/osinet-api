@@ -5,6 +5,8 @@ from fastapi import FastAPI
 from app.api.routes.health import router as health_router
 from app.api.routes.investigations import router as investigations_router
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="OSINT Intelligence API",
     description=(
